@@ -13,6 +13,6 @@ Ce projet est un site portfolio simple réalisé dans le cadre d'un projet unive
 - ![Contact section](assets/img/screenshots/contact.png)
 
 ## Liens
-- **Site (GitHub Pages)** : [Lien vers votre site en ligne]
-- **Dépôt GitHub** : [Lien vers ce dépôt GitHub]
+- **Site (GitHub Pages)** : [https://mariemlab2026.github.io/cv-en-ligne-Mariem-Traore](https://mariemlab2026.github.io/cv-en-ligne-Mariem-Traore/)
+- **Dépôt GitHub** : [https://github.com/Mariemlab2026/cv-en-ligne-Mariem-Traore](https://github.com/Mariemlab2026/cv-en-ligne-Mariem-Traore)
 - **LinkedIn** : [https://www.linkedin.com/in/mariem-traoré-0b8ab23b3/](https://www.linkedin.com/in/mariem-traoré-0b8ab23b3/)
